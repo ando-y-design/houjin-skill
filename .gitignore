@@ -1,0 +1,4 @@
+.env
+*.txt
+!*.example.txt
+__pycache__/
